@@ -58,8 +58,3 @@ Near zero: a static site on S3 + CloudFront costs cents per month, and my budget
 - How CloudFront + Origin Access Control keeps an S3 bucket private while still serving a public website.
 - How OIDC removes stored cloud keys from CI/CD.
 - The Terraform workflow: I write code, `plan` to review exactly what will change, then `apply` — and I commit the lock file so my provider version is pinned.
-
-## Next
-
-- [ ] Custom domain with ACM certificate
-- [ ] Project 2: secure 3-tier app on AWS
